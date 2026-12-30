@@ -3,7 +3,7 @@ import traceback
 
 import pygame
 
-from Algorithms import ALGORITHMS, create_maze, add_connections
+from Application.Algorithms import ALGORITHMS, create_maze, add_connections
 
 TOKENS = {
     "color": {
